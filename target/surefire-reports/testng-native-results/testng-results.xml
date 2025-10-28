@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-28T09:51:58 MSK" name="Surefire suite" finished-at="2025-10-28T09:51:58 MSK" duration-ms="43">
+    <groups>
+    </groups>
+    <test started-at="2025-10-28T09:51:58 MSK" name="Surefire test" finished-at="2025-10-28T09:51:58 MSK" duration-ms="43">
+      <class name="CalculatorTestNGTests">
+        <test-method signature="addingTest()[pri:0, instance:CalculatorTestNGTests@f8c1ddd]" started-at="2025-10-28T09:51:58 MSK" name="addingTest" finished-at="2025-10-28T09:51:58 MSK" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingTest -->
+        <test-method signature="divisionTest()[pri:0, instance:CalculatorTestNGTests@f8c1ddd]" started-at="2025-10-28T09:51:58 MSK" name="divisionTest" finished-at="2025-10-28T09:51:58 MSK" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- divisionTest -->
+        <test-method signature="multiplicationTest()[pri:0, instance:CalculatorTestNGTests@f8c1ddd]" started-at="2025-10-28T09:51:58 MSK" name="multiplicationTest" finished-at="2025-10-28T09:51:58 MSK" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- multiplicationTest -->
+        <test-method signature="substructionTest()[pri:0, instance:CalculatorTestNGTests@f8c1ddd]" started-at="2025-10-28T09:51:58 MSK" name="substructionTest" finished-at="2025-10-28T09:51:58 MSK" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- substructionTest -->
+      </class> <!-- CalculatorTestNGTests -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
