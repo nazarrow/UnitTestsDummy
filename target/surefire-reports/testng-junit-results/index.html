@@ -92,7 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">18 methods,   18 passed</span>
+                    <span class="method-stats">19 methods,   19 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -138,17 +138,12 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="RectangleJUnitTests" class="method navigator-link" hash-for-method="checkSettingLength">checkSettingLength</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Surefire_suite" title="RectangleTestNGTests" class="method navigator-link" hash-for-method="checkSettingLength">checkSettingLength</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="RectangleJUnitTests" class="method navigator-link" hash-for-method="checkSettingWidth">checkSettingWidth</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="RectangleJUnitTests" class="method navigator-link" hash-for-method="checkSettingLength">checkSettingLength</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -158,12 +153,17 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="CalculatorJUnitTests" class="method navigator-link" hash-for-method="divisionTest">divisionTest</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="RectangleJUnitTests" class="method navigator-link" hash-for-method="checkSettingWidth">checkSettingWidth</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="EvenOddCheckerJUnitTests" class="method navigator-link" hash-for-method="evenNumbers">evenNumbers</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="CalculatorJUnitTests" class="method navigator-link" hash-for-method="divisionByZero">divisionByZero</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="CalculatorJUnitTests" class="method navigator-link" hash-for-method="divisionTest">divisionTest</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -173,17 +173,22 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="EvenOddCheckerJUnitTests" class="method navigator-link" hash-for-method="evenNumbers">evenNumbers</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Surefire_suite" title="CalculatorJUnitTests" class="method navigator-link" hash-for-method="multiplicationTest">multiplicationTest</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="EvenOddCheckerJUnitTests" class="method navigator-link" hash-for-method="oddNumbers">oddNumbers</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="EvenOddCheckerTestNGTests" class="method navigator-link" hash-for-method="oddNumbers">oddNumbers</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="EvenOddCheckerTestNGTests" class="method navigator-link" hash-for-method="oddNumbers">oddNumbers</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="EvenOddCheckerJUnitTests" class="method navigator-link" hash-for-method="oddNumbers">oddNumbers</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -279,6 +284,13 @@
                   <a name="addingTest">
                   </a> <!-- addingTest -->
                   <span class="method-name">addingTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="divisionByZero">
+                  </a> <!-- divisionByZero -->
+                  <span class="method-name">divisionByZero</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
@@ -424,84 +436,88 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(18);
+data.addRows(19);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'substructionTest')
+data.setCell(0, 1, 'multiplicationTest')
 data.setCell(0, 2, 'CalculatorJUnitTests')
-data.setCell(0, 3, 19);
+data.setCell(0, 3, 16);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'divisionTest')
+data.setCell(1, 1, 'divisionByZero')
 data.setCell(1, 2, 'CalculatorJUnitTests')
-data.setCell(1, 3, 18);
+data.setCell(1, 3, 16);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'multiplicationTest')
+data.setCell(2, 1, 'substructionTest')
 data.setCell(2, 2, 'CalculatorJUnitTests')
-data.setCell(2, 3, 18);
+data.setCell(2, 3, 16);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'addingTest')
+data.setCell(3, 1, 'divisionTest')
 data.setCell(3, 2, 'CalculatorJUnitTests')
-data.setCell(3, 3, 18);
+data.setCell(3, 3, 16);
 data.setCell(4, 0, 4)
-data.setCell(4, 1, 'checkSettingWidth')
-data.setCell(4, 2, 'RectangleJUnitTests')
-data.setCell(4, 3, 4);
+data.setCell(4, 1, 'addingTest')
+data.setCell(4, 2, 'CalculatorJUnitTests')
+data.setCell(4, 3, 16);
 data.setCell(5, 0, 5)
-data.setCell(5, 1, 'checkSettingLength')
+data.setCell(5, 1, 'checkGettingLength')
 data.setCell(5, 2, 'RectangleJUnitTests')
-data.setCell(5, 3, 3);
+data.setCell(5, 3, 2);
 data.setCell(6, 0, 6)
 data.setCell(6, 1, 'checkGettingWidth')
-data.setCell(6, 2, 'RectangleJUnitTests')
-data.setCell(6, 3, 3);
+data.setCell(6, 2, 'RectangleTestNGTests')
+data.setCell(6, 3, 2);
 data.setCell(7, 0, 7)
-data.setCell(7, 1, 'evenNumbers')
-data.setCell(7, 2, 'EvenOddCheckerJUnitTests')
+data.setCell(7, 1, 'checkSettingWidth')
+data.setCell(7, 2, 'RectangleTestNGTests')
 data.setCell(7, 3, 2);
 data.setCell(8, 0, 8)
-data.setCell(8, 1, 'checkGettingArea')
+data.setCell(8, 1, 'checkSettingLength')
 data.setCell(8, 2, 'RectangleTestNGTests')
 data.setCell(8, 3, 2);
 data.setCell(9, 0, 9)
-data.setCell(9, 1, 'checkGettingArea')
+data.setCell(9, 1, 'checkGettingWidth')
 data.setCell(9, 2, 'RectangleJUnitTests')
 data.setCell(9, 3, 2);
 data.setCell(10, 0, 10)
-data.setCell(10, 1, 'checkSettingWidth')
+data.setCell(10, 1, 'checkGettingArea')
 data.setCell(10, 2, 'RectangleTestNGTests')
 data.setCell(10, 3, 2);
 data.setCell(11, 0, 11)
 data.setCell(11, 1, 'checkSettingLength')
-data.setCell(11, 2, 'RectangleTestNGTests')
+data.setCell(11, 2, 'RectangleJUnitTests')
 data.setCell(11, 3, 2);
 data.setCell(12, 0, 12)
-data.setCell(12, 1, 'checkGettingWidth')
-data.setCell(12, 2, 'RectangleTestNGTests')
+data.setCell(12, 1, 'checkSettingWidth')
+data.setCell(12, 2, 'RectangleJUnitTests')
 data.setCell(12, 3, 2);
 data.setCell(13, 0, 13)
-data.setCell(13, 1, 'checkGettingLength')
+data.setCell(13, 1, 'checkGettingArea')
 data.setCell(13, 2, 'RectangleJUnitTests')
 data.setCell(13, 3, 2);
 data.setCell(14, 0, 14)
 data.setCell(14, 1, 'checkGettingLength')
 data.setCell(14, 2, 'RectangleTestNGTests')
-data.setCell(14, 3, 1);
+data.setCell(14, 3, 0);
 data.setCell(15, 0, 15)
-data.setCell(15, 1, 'oddNumbers')
-data.setCell(15, 2, 'EvenOddCheckerJUnitTests')
-data.setCell(15, 3, 1);
+data.setCell(15, 1, 'evenNumbers')
+data.setCell(15, 2, 'EvenOddCheckerTestNGTests')
+data.setCell(15, 3, 0);
 data.setCell(16, 0, 16)
 data.setCell(16, 1, 'oddNumbers')
 data.setCell(16, 2, 'EvenOddCheckerTestNGTests')
-data.setCell(16, 3, 1);
+data.setCell(16, 3, 0);
 data.setCell(17, 0, 17)
 data.setCell(17, 1, 'evenNumbers')
-data.setCell(17, 2, 'EvenOddCheckerTestNGTests')
-data.setCell(17, 3, 1);
+data.setCell(17, 2, 'EvenOddCheckerJUnitTests')
+data.setCell(17, 3, 0);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'oddNumbers')
+data.setCell(18, 2, 'EvenOddCheckerJUnitTests')
+data.setCell(18, 3, 0);
 window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 101 ms</span>
+              <span class="suite-total-time">Total running time: 98 ms</span>
               <div id="times-div-Surefire_suite">
               </div> <!-- times-div-Surefire_suite -->
             </div> <!-- times-div -->
@@ -529,88 +545,92 @@ return data;
             <div class="chronological-class">
               <div class="chronological-class-name">CalculatorJUnitTests</div> <!-- chronological-class-name -->
               <div class="test-method">
-                <span class="method-name">addingTest</span>
+                <span class="method-name">multiplicationTest</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">divisionByZero</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">substructionTest</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">divisionTest</span>
-                <span class="method-start">1 ms</span>
+                <span class="method-start">0 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <span class="method-name">multiplicationTest</span>
-                <span class="method-start">1 ms</span>
+                <span class="method-name">addingTest</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">EvenOddCheckerTestNGTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">evenNumbers</span>
+                <span class="method-start">16 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <span class="method-name">substructionTest</span>
-                <span class="method-start">1 ms</span>
+                <span class="method-name">oddNumbers</span>
+                <span class="method-start">16 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">EvenOddCheckerJUnitTests</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">evenNumbers</span>
-                <span class="method-start">21 ms</span>
+                <span class="method-start">16 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">oddNumbers</span>
-                <span class="method-start">21 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">EvenOddCheckerTestNGTests</div> <!-- chronological-class-name -->
-              <div class="test-method">
-                <span class="method-name">oddNumbers</span>
-                <span class="method-start">24 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">evenNumbers</span>
-                <span class="method-start">25 ms</span>
+                <span class="method-start">16 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">RectangleJUnitTests</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">checkGettingLength</span>
-                <span class="method-start">27 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">checkSettingLength</span>
-                <span class="method-start">28 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">checkGettingArea</span>
-                <span class="method-start">28 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">checkSettingWidth</span>
-                <span class="method-start">28 ms</span>
+                <span class="method-start">31 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">checkGettingWidth</span>
-                <span class="method-start">28 ms</span>
+                <span class="method-start">31 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">checkSettingLength</span>
+                <span class="method-start">31 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">checkSettingWidth</span>
+                <span class="method-start">31 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">checkGettingArea</span>
+                <span class="method-start">31 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">RectangleTestNGTests</div> <!-- chronological-class-name -->
               <div class="test-method">
-                <span class="method-name">checkGettingArea</span>
-                <span class="method-start">33 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
                 <span class="method-name">checkGettingLength</span>
-                <span class="method-start">33 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">checkSettingLength</span>
-                <span class="method-start">33 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">checkSettingWidth</span>
-                <span class="method-start">34 ms</span>
+                <span class="method-start">38 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">checkGettingWidth</span>
-                <span class="method-start">34 ms</span>
+                <span class="method-start">38 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">checkSettingWidth</span>
+                <span class="method-start">38 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">checkSettingLength</span>
+                <span class="method-start">38 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">checkGettingArea</span>
+                <span class="method-start">38 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

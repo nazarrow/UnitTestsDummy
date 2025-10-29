@@ -1,7 +1,5 @@
 import org.junit.Test;
-
-import static org.testng.Assert.assertFalse;
-import static org.testng.Assert.assertTrue;
+import static org.testng.Assert.*;
 
 public class EvenOddCheckerTestNGTests {
     @Test
