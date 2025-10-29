@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="19" passed="19" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-29T10:25:38 MSK" name="Surefire suite" finished-at="2025-10-29T10:25:38 MSK" duration-ms="88">
+    <groups>
+    </groups>
+    <test started-at="2025-10-29T10:25:38 MSK" name="Surefire test" finished-at="2025-10-29T10:25:38 MSK" duration-ms="88">
+      <class name="EvenOddCheckerJUnitTests">
+        <test-method signature="evenNumbers()" started-at="2025-10-29T10:25:38 MSK" name="evenNumbers" finished-at="2025-10-29T10:25:38 MSK" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- evenNumbers -->
+        <test-method signature="oddNumbers()" started-at="2025-10-29T10:25:38 MSK" name="oddNumbers" finished-at="2025-10-29T10:25:38 MSK" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- oddNumbers -->
+      </class> <!-- EvenOddCheckerJUnitTests -->
+      <class name="RectangleJUnitTests">
+        <test-method signature="checkGettingLength()" started-at="2025-10-29T10:25:38 MSK" name="checkGettingLength" finished-at="2025-10-29T10:25:38 MSK" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkGettingLength -->
+        <test-method signature="checkGettingWidth()" started-at="2025-10-29T10:25:38 MSK" name="checkGettingWidth" finished-at="2025-10-29T10:25:38 MSK" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkGettingWidth -->
+        <test-method signature="checkSettingLength()" started-at="2025-10-29T10:25:38 MSK" name="checkSettingLength" finished-at="2025-10-29T10:25:38 MSK" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkSettingLength -->
+        <test-method signature="checkSettingWidth()" started-at="2025-10-29T10:25:38 MSK" name="checkSettingWidth" finished-at="2025-10-29T10:25:38 MSK" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkSettingWidth -->
+        <test-method signature="checkGettingArea()" started-at="2025-10-29T10:25:38 MSK" name="checkGettingArea" finished-at="2025-10-29T10:25:38 MSK" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkGettingArea -->
+      </class> <!-- RectangleJUnitTests -->
+      <class name="RectangleTestNGTests">
+        <test-method signature="checkGettingLength()" started-at="2025-10-29T10:25:38 MSK" name="checkGettingLength" finished-at="2025-10-29T10:25:38 MSK" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkGettingLength -->
+        <test-method signature="checkGettingWidth()" started-at="2025-10-29T10:25:38 MSK" name="checkGettingWidth" finished-at="2025-10-29T10:25:38 MSK" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkGettingWidth -->
+        <test-method signature="checkSettingWidth()" started-at="2025-10-29T10:25:38 MSK" name="checkSettingWidth" finished-at="2025-10-29T10:25:38 MSK" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkSettingWidth -->
+        <test-method signature="checkSettingLength()" started-at="2025-10-29T10:25:38 MSK" name="checkSettingLength" finished-at="2025-10-29T10:25:38 MSK" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkSettingLength -->
+        <test-method signature="checkGettingArea()" started-at="2025-10-29T10:25:38 MSK" name="checkGettingArea" finished-at="2025-10-29T10:25:38 MSK" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkGettingArea -->
+      </class> <!-- RectangleTestNGTests -->
+      <class name="CalculatorJUnitTests">
+        <test-method signature="multiplicationTest()" started-at="2025-10-29T10:25:38 MSK" name="multiplicationTest" finished-at="2025-10-29T10:25:38 MSK" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- multiplicationTest -->
+        <test-method signature="divisionByZero()" started-at="2025-10-29T10:25:38 MSK" name="divisionByZero" finished-at="2025-10-29T10:25:38 MSK" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- divisionByZero -->
+        <test-method signature="substructionTest()" started-at="2025-10-29T10:25:38 MSK" name="substructionTest" finished-at="2025-10-29T10:25:38 MSK" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- substructionTest -->
+        <test-method signature="divisionTest()" started-at="2025-10-29T10:25:38 MSK" name="divisionTest" finished-at="2025-10-29T10:25:38 MSK" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- divisionTest -->
+        <test-method signature="addingTest()" started-at="2025-10-29T10:25:38 MSK" name="addingTest" finished-at="2025-10-29T10:25:38 MSK" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingTest -->
+      </class> <!-- CalculatorJUnitTests -->
+      <class name="EvenOddCheckerTestNGTests">
+        <test-method signature="evenNumbers()" started-at="2025-10-29T10:25:38 MSK" name="evenNumbers" finished-at="2025-10-29T10:25:38 MSK" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- evenNumbers -->
+        <test-method signature="oddNumbers()" started-at="2025-10-29T10:25:38 MSK" name="oddNumbers" finished-at="2025-10-29T10:25:38 MSK" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- oddNumbers -->
+      </class> <!-- EvenOddCheckerTestNGTests -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
